@@ -1,0 +1,190 @@
+{
+  "symbol": "GBPUSD",
+  "metrics": {
+    "n": 16,
+    "win_rate": 0.5,
+    "pnl_usd": -125.00000000028498,
+    "avg_pnl_usd": -7.8125000000178115,
+    "sharpe": -2.0329648461564918,
+    "avg_mae_pips": 2.2875000000008305,
+    "avg_mfe_pips": 2.50312499999919
+  },
+  "trades": [
+    {
+      "direction": "long",
+      "entry": 1.3831250000000002,
+      "exit": 1.382825,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 2,
+      "reason": "sl",
+      "mae_pips": 4.20000000000087,
+      "mfe_pips": 1.1999999999989797
+    },
+    {
+      "direction": "long",
+      "entry": 1.376265,
+      "exit": 1.3763649999999998,
+      "pnl_pips": 0.549999999998197,
+      "pnl_usd": 5.49999999998197,
+      "bars_held": 5,
+      "reason": "time_stop",
+      "mae_pips": 1.100000000000545,
+      "mfe_pips": 2.2999999999995246
+    },
+    {
+      "direction": "long",
+      "entry": 1.3709250000000002,
+      "exit": 1.371275,
+      "pnl_pips": 1.7999999999986145,
+      "pnl_usd": 17.999999999986144,
+      "bars_held": 5,
+      "reason": "tp",
+      "mae_pips": 0.0,
+      "mfe_pips": 4.999999999997229
+    },
+    {
+      "direction": "long",
+      "entry": 1.366265,
+      "exit": 1.3664249999999998,
+      "pnl_pips": 0.849999999997942,
+      "pnl_usd": 8.49999999997942,
+      "bars_held": 5,
+      "reason": "time_stop",
+      "mae_pips": 0.0,
+      "mfe_pips": 2.7999999999983594
+    },
+    {
+      "direction": "long",
+      "entry": 1.372295,
+      "exit": 1.3719949999999999,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 3,
+      "reason": "sl",
+      "mae_pips": 3.4000000000000696,
+      "mfe_pips": 0.0
+    },
+    {
+      "direction": "long",
+      "entry": 1.3720750000000002,
+      "exit": 1.371775,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 3,
+      "reason": "sl",
+      "mae_pips": 3.900000000001125,
+      "mfe_pips": 0.0
+    },
+    {
+      "direction": "long",
+      "entry": 1.358945,
+      "exit": 1.3588449999999999,
+      "pnl_pips": -1.7000000000021103,
+      "pnl_usd": -17.000000000021103,
+      "bars_held": 5,
+      "reason": "time_stop",
+      "mae_pips": 1.6000000000016001,
+      "mfe_pips": 0.0
+    },
+    {
+      "direction": "long",
+      "entry": 1.3666850000000001,
+      "exit": 1.367035,
+      "pnl_pips": 2.799999999998504,
+      "pnl_usd": 27.999999999985043,
+      "bars_held": 2,
+      "reason": "tp",
+      "mae_pips": 0.0,
+      "mfe_pips": 5.799999999998029
+    },
+    {
+      "direction": "long",
+      "entry": 1.3649550000000001,
+      "exit": 1.365305,
+      "pnl_pips": 2.799999999998504,
+      "pnl_usd": 27.999999999985043,
+      "bars_held": 2,
+      "reason": "tp",
+      "mae_pips": 0.0,
+      "mfe_pips": 4.849999999998467
+    },
+    {
+      "direction": "long",
+      "entry": 1.365175,
+      "exit": 1.3655249999999999,
+      "pnl_pips": 2.799999999998504,
+      "pnl_usd": 27.999999999985043,
+      "bars_held": 2,
+      "reason": "tp",
+      "mae_pips": 0.0,
+      "mfe_pips": 4.3999999999999595
+    },
+    {
+      "direction": "long",
+      "entry": 1.366505,
+      "exit": 1.366205,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 2,
+      "reason": "sl",
+      "mae_pips": 3.00000000000189,
+      "mfe_pips": 3.5999999999991594
+    },
+    {
+      "direction": "long",
+      "entry": 1.3624850000000002,
+      "exit": 1.362185,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 2,
+      "reason": "sl",
+      "mae_pips": 11.900000000002464,
+      "mfe_pips": 0.0
+    },
+    {
+      "direction": "long",
+      "entry": 1.3596350000000001,
+      "exit": 1.3599649999999999,
+      "pnl_pips": 1.6999999999979594,
+      "pnl_usd": 16.999999999979593,
+      "bars_held": 5,
+      "reason": "time_stop",
+      "mae_pips": 1.4000000000025103,
+      "mfe_pips": 3.8999999999989043
+    },
+    {
+      "direction": "long",
+      "entry": 1.3574350000000002,
+      "exit": 1.357135,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 2,
+      "reason": "sl",
+      "mae_pips": 2.700000000002145,
+      "mfe_pips": 0.0
+    },
+    {
+      "direction": "long",
+      "entry": 1.348195,
+      "exit": 1.3478949999999998,
+      "pnl_pips": -3.70000000000189,
+      "pnl_usd": -37.0000000000189,
+      "bars_held": 5,
+      "reason": "sl",
+      "mae_pips": 3.4000000000000696,
+      "mfe_pips": 1.40000000000029
+    },
+    {
+      "direction": "long",
+      "entry": 1.349595,
+      "exit": 1.349945,
+      "pnl_pips": 1.7999999999986145,
+      "pnl_usd": 17.999999999986144,
+      "bars_held": 3,
+      "reason": "tp",
+      "mae_pips": 0.0,
+      "mfe_pips": 4.799999999998139
+    }
+  ]
+}
